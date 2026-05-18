@@ -41,8 +41,7 @@ function App() {
 // such as fetching data from an API when the component mounts.
 // Load tasks when component mounts(initial render) which builds the DOM and updates it.
   useEffect(() => {
-    // eslint-disable-next-line react-hooks/set-state-in-effect
-    loadTasks();
+   loadTasks();
   }, []);//
   // we pass an empty dependency array as the second argument to useEffect, 
   // which means this effect will only run once when the component mounts, preventing it from running on every re-render.

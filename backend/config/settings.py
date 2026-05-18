@@ -31,7 +31,9 @@ INSTALLED_APPS = [
     'tasks',
     'corsheaders',
 ]
-
+#CORS - Cross Origin Resource Sharing - is a security feature implemented by web browsers 
+# to restrict web pages from making requests to a different domain than the one that served the web page.
+# CORS is the browser asking the backend 'is this website allowed access to your data'?
 MIDDLEWARE = [
     'django.middleware.security.SecurityMiddleware',
     # I added cors middleware to the middleware list to handle CORS requests, 

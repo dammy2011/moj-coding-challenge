@@ -15,6 +15,7 @@ body {
   background-color: #f8fafc;
   color: #1f2937;
   line-height: 1.6;
+  cursor: default;
 }
 
 code {
@@ -30,6 +31,16 @@ h1, h2, h3, h4, h5, h6, p, ul, ol {
 
 button {
   font-family: inherit;
+  cursor: pointer;
+}
+
+input,
+textarea {
+  cursor: text;
+}
+
+select {
+  cursor: pointer;
 }
 
 /* Focus styles for accessibility */
