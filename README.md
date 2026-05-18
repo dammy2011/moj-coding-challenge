@@ -9,7 +9,7 @@ This repository contains my submission for the HMCTS Case Management Coding Chal
 ### Frontend
 - Reactjs
 ### Database
--MySQL
+- MySQL
 ### Testing libraries
 - Django REST Framework Testing Library(APITestCase)
 - React Testing Library(jest)
